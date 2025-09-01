@@ -13,7 +13,7 @@ Live Demo: [https://apgapg.github.io/pie_chart/](https://apgapg.github.io/pie_ch
 ## 💻 Installation
 In the `dependencies:` section of your `pubspec.yaml`, add the following line:
 
-[![Version](https://img.shields.io/pub/v/pie_chart.svg)](https://pub.dartlang.org/packages/pie_chart)
+[![Version](https://img.shields.io/pub/v/pie_chart.svg)](https://pub.dev/packages/pie_chart)
 
 ```yaml
 dependencies:
@@ -232,9 +232,9 @@ centerWidget: Container(color: Colors.red, child: const Text("Center"))
 <img src="https://raw.githubusercontent.com/apgapg/pie_chart/master/res/s13.png"  height = "400" alt="PieChart">
 
 ## ⭐ My Flutter Packages
-- [json_table](https://pub.dartlang.org/packages/json_table)  [![GitHub stars](https://img.shields.io/github/stars/apgapg/json_table.svg?style=social)](https://github.com/apgapg/json_table)  Create Flutter Json Table from json map directly.
-- [avatar_glow](https://pub.dartlang.org/packages/avatar_glow)  [![GitHub stars](https://img.shields.io/github/stars/apgapg/avatar_glow.svg?style=social)](https://github.com/apgapg/avatar_glow)  Flutter Avatar Glow Widget with glowing animation.
-- [search_widget](https://pub.dartlang.org/packages/search_widget)  [![GitHub stars](https://img.shields.io/github/stars/apgapg/search_widget.svg?style=social)](https://github.com/apgapg/search_widget)  Flutter Search Widget for selecting an option from list.
+- [json_table](https://pub.dev/packages/json_table)  [![GitHub stars](https://img.shields.io/github/stars/apgapg/json_table.svg?style=social)](https://github.com/apgapg/json_table)  Create Flutter Json Table from json map directly.
+- [avatar_glow](https://pub.dev/packages/avatar_glow)  [![GitHub stars](https://img.shields.io/github/stars/apgapg/avatar_glow.svg?style=social)](https://github.com/apgapg/avatar_glow)  Flutter Avatar Glow Widget with glowing animation.
+- [search_widget](https://pub.dev/packages/search_widget)  [![GitHub stars](https://img.shields.io/github/stars/apgapg/search_widget.svg?style=social)](https://github.com/apgapg/search_widget)  Flutter Search Widget for selecting an option from list.
 - [animating_location_pin](https://pub.dev/packages/animating_location_pin)  [![GitHub stars](https://img.shields.io/github/stars/apgapg/animating_location_pin.svg?style=social)](https://github.com/apgapg/animating_location_pin)  Flutter Animating Location Pin Widget providing Animating Location Pin Widget which can be used while fetching device location.
 
 ## ⭐ My Flutter Apps
