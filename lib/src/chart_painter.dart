@@ -1,5 +1,6 @@
 import 'dart:math' as math;
 
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:pie_chart/pie_chart.dart';
 
@@ -271,5 +272,7 @@ class PieChartPainter extends CustomPainter {
 
   @override
   bool shouldRepaint(PieChartPainter oldDelegate) =>
-      oldDelegate._totalAngle != _totalAngle;
+      oldDelegate._totalAngle != _totalAngle ||
+      oldDelegate._total != _total ||
+      !listEquals(oldDelegate._subParts, _subParts);
 }
